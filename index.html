@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chhajan Panchayat Tournament | KLP Session 3</title>
+<style>
+:root{--green:#087443;--dark:#10251d;--gold:#f3c969;--paper:#f4f7f4}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--paper);color:var(--dark)}header{background:linear-gradient(135deg,#063d2a,#087443);color:white;text-align:center;padding:38px 18px 30px}header .ball{font-size:42px}h1{font-size:clamp(25px,5vw,42px);margin:8px 0}header p{margin:6px}.tag{display:inline-block;background:var(--gold);color:#1b291f;border-radius:30px;padding:7px 15px;font-weight:800;margin-top:12px}.wrap{max-width:900px;margin:22px auto;padding:0 14px}.card{background:white;border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 5px 22px #1231}.price{font-size:30px;color:var(--green);font-weight:900}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-weight:650;margin-bottom:6px}input,select{width:100%;padding:12px;border:1px solid #cbd6ce;border-radius:10px;font:inherit}button,.wa{background:var(--green);color:white;border:0;border-radius:10px;padding:13px 18px;font-size:16px;font-weight:750;display:inline-block;text-decoration:none;cursor:pointer}.qr{display:block;max-width:330px;width:100%;margin:12px auto;border:1px solid #ddd;border-radius:12px}.note{background:#fff7df;border-left:4px solid #d69d22;padding:12px;border-radius:8px;font-size:14px}.muted{color:#607168;font-size:14px}footer{text-align:center;padding:25px;color:#607168}@media(max-width:600px){.grid{grid-template-columns:1fr}.card{padding:17px}}
+</style></head><body>
+<header><div class="ball">🏏</div><h1>CHHAJAN PANCHAYAT TOURNAMENT</h1><p><b>KLP SESSION 3</b></p><p>Muzaffarpur, Bihar</p><span class="tag">PLAYER REGISTRATION · ₹150</span></header>
+<main class="wrap">
+<section class="card"><h2>खिलाड़ी रजिस्ट्रेशन</h2><p class="muted">यह अभी डेमो फॉर्म है। जानकारी इस पेज पर स्थायी रूप से सेव नहीं होती।</p>
+<form id="reg"><div class="grid">
+<div><label>खिलाड़ी का नाम *</label><input name="player" required maxlength="80"></div>
+<div><label>पिता/अभिभावक का नाम *</label><input name="guardian" required maxlength="80"></div>
+<div><label>मोबाइल नंबर *</label><input name="mobile" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का नंबर"></div>
+<div><label>गांव *</label><input name="village" required maxlength="80"></div>
+<div><label>पंचायत *</label><input name="panchayat" required maxlength="80"></div>
+<div><label>उम्र *</label><input name="age" required type="number" min="1" max="100"></div>
+<div><label>खेल भूमिका *</label><select name="role"><option>Batsman</option><option>Bowler</option><option>All Rounder</option><option>Wicket Keeper</option></select></div>
+<div><label>अनुभव</label><select name="experience"><option>स्थानीय खिलाड़ी</option><option>क्लब खिलाड़ी</option><option>नया खिलाड़ी</option></select></div>
+</div><p class="note">यदि खिलाड़ी 18 वर्ष से कम है, तो अभिभावक की अनुमति लेकर ही आवेदन करें। सार्वजनिक वेबसाइट पर बच्चों की निजी जानकारी बिना उचित सुरक्षा के जमा न करें।</p><button type="submit">WhatsApp पर आवेदन विवरण भेजें</button></form></section>
+<section class="card"><h2>रजिस्ट्रेशन फीस / UPI भुगतान</h2><div class="price">₹150</div><p>नीचे दिया गया QR स्कैन करके ₹150 भुगतान करें। भुगतान करने से पहले UPI ऐप में प्राप्तकर्ता का नाम जांच लें।</p><img class="qr" src="payment-qr.jpg" alt="आयोजक का UPI QR Code"><p class="muted" style="text-align:center">UPI प्राप्तकर्ता: Raushan Kumar (आयोजक द्वारा बताया गया)</p><p class="note">भुगतान के बाद UPI Transaction ID आयोजक को WhatsApp पर भेजें। यह डेमो वेबसाइट भुगतान की पुष्टि या अपने-आप रसीद जारी नहीं करती।</p><a class="wa" href="https://wa.me/919304476459" target="_blank" rel="noopener">WhatsApp: +91 93044 76459</a></section>
+<section class="card"><h2>संपर्क</h2><p>Chhajan Panchayat Tournament – KLP Session 3</p><p>Muzaffarpur, Bihar</p><p>WhatsApp: +91 93044 76459</p></section>
+</main><footer>© Chhajan Panchayat Tournament · KLP Session 3</footer>
+<script>document.getElementById('reg').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this);const lines=['Chhajan Panchayat Tournament - KLP Session 3','Player: '+d.get('player'),'Parent/Guardian: '+d.get('guardian'),'Mobile: '+d.get('mobile'),'Village: '+d.get('village'),'Panchayat: '+d.get('panchayat'),'Age: '+d.get('age'),'Role: '+d.get('role'),'Experience: '+d.get('experience'),'Registration fee: Rs 150','Payment transaction ID: (please add separately)'];window.open('https://wa.me/919304476459?text='+encodeURIComponent(lines.join('\n')),'_blank');});</script>
+</body></html>
